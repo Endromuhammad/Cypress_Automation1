@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='UTF-8'?><?xml-stylesheet href="http://www.blogger.com/styles/atom.css" type="text/css"?><feed xmlns='http://www.w3.org/2005/Atom' xmlns:openSearch='http://a9.com/-/spec/opensearchrss/1.0/' xmlns:blogger='http://schemas.google.com/blogger/2008' xmlns:georss='http://www.georss.org/georss' xmlns:gd="http://schemas.google.com/g/2005" xmlns:thr='http://purl.org/syndication/thread/1.0'><id>tag:blogger.com,1999:blog-9072944740981009346</id><updated>2025-09-09T02:31:28.700-07:00</updated><title type='text'>Automation Testing Practice</title><subtitle type='html'>For Selenium, Cypress &amp;amp; Playwright</subtitle><link rel='http://schemas.google.com/g/2005#feed' type='application/atom+xml' href='https://testautomationpractice.blogspot.com/feeds/posts/default'/><link rel='self' type='application/atom+xml' href='https://www.blogger.com/feeds/9072944740981009346/posts/default'/><link rel='alternate' type='text/html' href='https://testautomationpractice.blogspot.com/'/><link rel='hub' href='http://pubsubhubbub.appspot.com/'/><author><name>Pavan</name><uri>http://www.blogger.com/profile/07510439986552710360</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/></author><generator version='7.00' uri='http://www.blogger.com'>Blogger</generator><openSearch:totalResults>1</openSearch:totalResults><openSearch:startIndex>1</openSearch:startIndex><openSearch:itemsPerPage>25</openSearch:itemsPerPage><entry><id>tag:blogger.com,1999:blog-9072944740981009346.post-1307673142697428135</id><published>2018-09-23T03:00:00.028-07:00</published><updated>2025-05-09T00:31:19.521-07:00</updated><title type='text'>GUI Elements</title><content type='html'>
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Form Elements&lt;/title&gt;
+  &lt;link href=&quot;https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/link&gt;
+  &lt;script src=&quot;https://code.jquery.com/jquery-3.5.1.slim.min.js&quot;&gt;&lt;/script&gt;
+  &lt;script src=&quot;https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js&quot;&gt;&lt;/script&gt;
+  &lt;script src=&quot;https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js&quot;&gt;&lt;/script&gt;
+  &lt;style type=&quot;text/css&quot;&gt;
+        #txtDate {
+            position: relative;
+            top: -7px;
+            margin-right: 5px;
+        }
+  &lt;/style&gt;
+  &lt;style&gt;
+    body {
+     
+      padding: 20px;
+      background-color: #e0e0e0; /* Light grey background */
+    
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    .date-picker-box {
+      display: inline-flex;
+      align-items: center;
+      padding: 15px;
+      border-radius: 50px;
+      box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+      transition: transform 0.2s;
+    }
+
+    .date-picker-box:hover {
+      transform: scale(1.05);
+    }
+
+    .date-picker-box input[type=&quot;date&quot;] {
+      border: none;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 20px;
+      background-color: #f0f0f0; /* Lighter grey for inputs */
+      color: #333;
+      outline: none;
+      box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+      transition: box-shadow 0.3s;
+    }
+
+    .date-picker-box input[type=&quot;date&quot;]:focus {
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .separator {
+      margin: 0 15px;
+      font-size: 20px;
+      color: #fff; /* White separator text */
+    }
+
+    .submit-btn {
+      margin-left: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      background-color: #696969; /* Dim grey button */
+      color: white;
+      border: none;
+      border-radius: 30px;
+      box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+      transition: background-color 0.3s, box-shadow 0.3s;
+    }
+
+    .submit-btn:hover {
+      background-color: #505050; /* Darker grey on hover */
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .result {
+      margin-top: 30px;
+      font-size: 20px;
+      color: #333;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class=&quot;form-group&quot;&gt;
+    &lt;label for=&quot;textbox&quot;&gt;Name:&lt;/label&gt; &lt;input class=&quot;form-control&quot; id=&quot;name&quot; maxlength=&quot;15&quot; placeholder=&quot;Enter Name&quot; required=&quot;&quot; type=&quot;text&quot; /&gt; &lt;label for=&quot;textbox&quot;&gt;Email:&lt;/label&gt; &lt;input class=&quot;form-control&quot; id=&quot;email&quot; maxlength=&quot;25&quot; placeholder=&quot;Enter EMail&quot; type=&quot;text&quot; /&gt; &lt;label for=&quot;textbox&quot;&gt;Phone:&lt;/label&gt; &lt;input class=&quot;form-control&quot; id=&quot;phone&quot; maxlength=&quot;10&quot; placeholder=&quot;Enter Phone&quot; type=&quot;text&quot; /&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;form-group&quot;&gt;
+    &lt;label for=&quot;textarea&quot;&gt;Address:&lt;/label&gt; 
+    &lt;textarea class=&quot;form-control&quot; id=&quot;textarea&quot;&gt;&lt;/textarea&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;form-group&quot;&gt;
+    &lt;label for=&quot;gender&quot;&gt;Gender:&lt;/label&gt;&lt;br /&gt;
+    &lt;div class=&quot;form-check form-check-inline&quot;&gt;
+      &lt;input class=&quot;form-check-input&quot; id=&quot;male&quot; name=&quot;gender&quot; type=&quot;radio&quot; value=&quot;male&quot; /&gt; &lt;label class=&quot;form-check-label&quot; for=&quot;male&quot;&gt;Male&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;form-check form-check-inline&quot;&gt;
+      &lt;input class=&quot;form-check-input&quot; id=&quot;female&quot; name=&quot;gender&quot; type=&quot;radio&quot; value=&quot;female&quot; /&gt; &lt;label class=&quot;form-check-label&quot; for=&quot;female&quot;&gt;Female&lt;/label&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;form-group&quot;&gt;
+    &lt;label for=&quot;days&quot;&gt;Days:&lt;/label&gt;&lt;br /&gt;
+    &lt;div class=&quot;form-check form-check-inline&quot;&gt;
+      &lt;input class=&quot;form-check-input&quot; id=&quot;sunday&quot; type=&quot;checkbox&quot; value=&quot;sunday&quot; /&gt; &lt;label class=&quot;form-check-label&quot; for=&quot;sunday&quot;&gt;Sunday&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;form-check form-check-inline&quot;&gt;
+      &lt;input class=&quot;form-check-input&quot; id=&quot;monday&quot; type=&quot;checkbox&quot; value=&quot;monday&quot; /&gt; &lt;label class=&quot;form-check-label&quot; for=&quot;monday&quot;&gt;Monday&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;form-check form-check-inline&quot;&gt;
+      &lt;input class=&quot;form-check-input&quot; id=&quot;tuesday&quot; type=&quot;checkbox&quot; value=&quot;tuesday&quot; /&gt; &lt;label class=&quot;form-check-label&quot; for=&quot;tuesday&quot;&gt;Tuesday&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;form-check form-check-inline&quot;&gt;
+      &lt;input class=&quot;form-check-input&quot; id=&quot;wednesday&quot; type=&quot;checkbox&quot; value=&quot;wednesday&quot; /&gt; &lt;label class=&quot;form-check-label&quot; for=&quot;wednesday&quot;&gt;Wednesday&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;form-check form-check-inline&quot;&gt;
+      &lt;input class=&quot;form-check-input&quot; id=&quot;thursday&quot; type=&quot;checkbox&quot; value=&quot;thursday&quot; /&gt; &lt;label class=&quot;form-check-label&quot; for=&quot;thursday&quot;&gt;Thursday&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;form-check form-check-inline&quot;&gt;
+      &lt;input class=&quot;form-check-input&quot; id=&quot;friday&quot; type=&quot;checkbox&quot; value=&quot;friday&quot; /&gt; &lt;label class=&quot;form-check-label&quot; for=&quot;friday&quot;&gt;Friday&lt;/label&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;form-check form-check-inline&quot;&gt;
+      &lt;input class=&quot;form-check-input&quot; id=&quot;saturday&quot; type=&quot;checkbox&quot; value=&quot;saturday&quot; /&gt; &lt;label class=&quot;form-check-label&quot; for=&quot;saturday&quot;&gt;Saturday&lt;/label&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;form-group&quot;&gt;
+    &lt;label for=&quot;country&quot;&gt;Country:&lt;/label&gt; &lt;select class=&quot;form-control&quot; id=&quot;country&quot;&gt;
+      &lt;option value=&quot;usa&quot;&gt;
+        United States
+      &lt;/option&gt;
+      &lt;option value=&quot;canada&quot;&gt;
+        Canada
+      &lt;/option&gt;
+      &lt;option value=&quot;uk&quot;&gt;
+        United Kingdom
+      &lt;/option&gt;
+      &lt;option value=&quot;germany&quot;&gt;
+        Germany
+      &lt;/option&gt;
+      &lt;option value=&quot;france&quot;&gt;
+        France
+      &lt;/option&gt;
+      &lt;option value=&quot;australia&quot;&gt;
+        Australia
+      &lt;/option&gt;
+      &lt;option value=&quot;japan&quot;&gt;
+        Japan
+      &lt;/option&gt;
+      &lt;option value=&quot;china&quot;&gt;
+        China
+      &lt;/option&gt;
+      &lt;option value=&quot;brazil&quot;&gt;
+        Brazil
+      &lt;/option&gt;
+      &lt;option value=&quot;india&quot;&gt;
+        India
+      &lt;/option&gt;
+    &lt;/select&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;form-group&quot;&gt;
+    &lt;label for=&quot;colors&quot;&gt;Colors:&lt;/label&gt; &lt;select class=&quot;form-control&quot; id=&quot;colors&quot; multiple=&quot;&quot;&gt;
+      &lt;option value=&quot;red&quot;&gt;
+        Red
+      &lt;/option&gt;
+      &lt;option value=&quot;blue&quot;&gt;
+        Blue
+      &lt;/option&gt;
+      &lt;option value=&quot;green&quot;&gt;
+        Green
+      &lt;/option&gt;
+      &lt;option value=&quot;yellow&quot;&gt;
+        Yellow
+      &lt;/option&gt;
+      &lt;option value=&quot;red&quot;&gt;
+        Red
+      &lt;/option&gt;
+      &lt;option value=&quot;white&quot;&gt;
+        White
+      &lt;/option&gt;
+      &lt;option value=&quot;green&quot;&gt;
+        Green
+      &lt;/option&gt;
+    &lt;/select&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;form-group&quot;&gt;
+    &lt;label for=&quot;animals&quot;&gt;Sorted List:&lt;/label&gt; &lt;select class=&quot;form-control&quot; id=&quot;animals&quot; multiple=&quot;&quot; name=&quot;animals&quot;&gt;
+      &lt;option value=&quot;cat&quot;&gt;
+        Cat
+      &lt;/option&gt;
+      &lt;option value=&quot;cheetah&quot;&gt;
+        Cheetah
+      &lt;/option&gt;
+      &lt;option value=&quot;deer&quot;&gt;
+        Deer
+      &lt;/option&gt;
+      &lt;option value=&quot;dog&quot;&gt;
+        Dog
+      &lt;/option&gt;
+      &lt;option value=&quot;elephant&quot;&gt;
+        Elephant
+      &lt;/option&gt;
+      &lt;option value=&quot;fox&quot;&gt;
+        Fox
+      &lt;/option&gt;
+      &lt;option value=&quot;giraffe&quot;&gt;
+        Giraffe
+      &lt;/option&gt;
+      &lt;option value=&quot;lion&quot;&gt;
+        Lion
+      &lt;/option&gt;
+      &lt;option value=&quot;rabbit&quot;&gt;
+        Rabbit
+      &lt;/option&gt;
+      &lt;option value=&quot;zebra&quot;&gt;
+        Zebra
+      &lt;/option&gt;
+    &lt;/select&gt;
+  &lt;/div&gt;
+  &lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;&lt;/meta&gt;
+    &lt;meta content=&quot;width=device-width, initial-scale=1&quot; name=&quot;viewport&quot;&gt;&lt;/meta&gt;
+    &lt;title&gt;jQuery UI Datepicker - Default functionality&lt;/title&gt;
+    &lt;link href=&quot;//code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/link&gt;
+    &lt;link href=&quot;/resources/demos/style.css&quot; rel=&quot;stylesheet&quot;&gt;&lt;/link&gt;
+    &lt;script src=&quot;https://code.jquery.com/jquery-3.6.0.js&quot;&gt;&lt;/script&gt;
+    &lt;script src=&quot;https://code.jquery.com/ui/1.13.2/jquery-ui.js&quot;&gt;&lt;/script&gt;
+    &lt;script&gt;
+    $( function() {
+    $( &quot;#datepicker&quot; ).datepicker();
+    } );
+    &lt;/script&gt;
+  &lt;/head&gt;
+  &lt;p&gt;Date Picker 1 (mm/dd/yyyy): &lt;input id=&quot;datepicker&quot; type=&quot;text&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;Date Picker 2  (dd/mm/yyyy) : &lt;input id=&quot;txtDate&quot; name=&quot;SelectedDate&quot; readonly=&quot;readonly&quot; type=&quot;text&quot; /&gt;&lt;/p&gt;
+  &lt;script src=&quot;https://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js&quot; type=&quot;text/javascript&quot;&gt;&lt;/script&gt; 
+  &lt;script src=&quot;https://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js&quot; type=&quot;text/javascript&quot;&gt;&lt;/script&gt;
+  &lt;link href=&quot;https://ajax.googleapis.com/ajax/libs/jqueryui/1.8/themes/base/jquery-ui.css&quot; rel=&quot;Stylesheet&quot; type=&quot;text/css&quot;&gt;&lt;/link&gt;
+  &lt;script type=&quot;text/javascript&quot;&gt;
+        $(function () {
+            // Enable datepicker on the input field, open on input click
+            $(&quot;#txtDate&quot;).datepicker({
+                changeMonth: true,
+                changeYear: true,
+                dateFormat: &#39;dd/mm/yy&#39;,
+                showOn: &#39;focus&#39; // Open date picker when input is focused/clicked
+            });
+        });
+  &lt;/script&gt;
+  &lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;&lt;/meta&gt;
+    &lt;meta content=&quot;width=device-width, initial-scale=1.0&quot; name=&quot;viewport&quot;&gt;&lt;/meta&gt;
+   
+  &lt;/head&gt;&lt;label&gt;Date Picker 3: (Select a Date Range)&lt;/label&gt;
+  &lt;div class=&quot;date-picker-box&quot;&gt;
+    &lt;input id=&quot;start-date&quot; placeholder=&quot;Start Date&quot; type=&quot;date&quot; /&gt; &lt;span class=&quot;separator&quot;&gt;to&lt;/span&gt; &lt;input id=&quot;end-date&quot; placeholder=&quot;End Date&quot; type=&quot;date&quot; /&gt; &lt;button class=&quot;submit-btn&quot; onclick=&quot;calculateRange()&quot;&gt;Submit&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;result&quot; id=&quot;result&quot;&gt;&lt;/div&gt;
+  &lt;script&gt;
+    function calculateRange() {
+      const startDate = document.getElementById(&#39;start-date&#39;).value;
+      const endDate = document.getElementById(&#39;end-date&#39;).value;
+
+      if (!startDate || !endDate) {
+        document.getElementById(&#39;result&#39;).innerText = &#39;Please select both start and end dates.&#39;;
+        return;
+      }
+
+      const start = new Date(startDate);
+      const end = new Date(endDate);
+
+      if (start &gt; end) {
+        document.getElementById(&#39;result&#39;).innerText = &#39;End date must be after start date.&#39;;
+      } else {
+        const diffTime = Math.abs(end - start);
+        const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+        document.getElementById(&#39;result&#39;).innerText = `You selected a range of ${diffDays} days.`;
+      }
+    }
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</content><link rel='edit' type='application/atom+xml' href='https://www.blogger.com/feeds/9072944740981009346/posts/default/1307673142697428135'/><link rel='self' type='application/atom+xml' href='https://www.blogger.com/feeds/9072944740981009346/posts/default/1307673142697428135'/><link rel='alternate' type='text/html' href='https://testautomationpractice.blogspot.com/2018/09/automation-form.html' title='GUI Elements'/><author><name>Pavan</name><uri>http://www.blogger.com/profile/07510439986552710360</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/></author></entry></feed>
